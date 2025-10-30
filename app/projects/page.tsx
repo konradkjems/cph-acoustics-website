@@ -45,14 +45,7 @@ const projects = [
     image: "/studio monitor.jpg",
     technologies: ["DSP", "Hardware"],
     description: "High-fidelity audio processing for professional studio monitors",
-  },
-  {
-    title: "Hearing Enhancement Device",
-    category: "Consumer Electronics",
-    image: "/hearing aid.jpg",
-    technologies: ["DSP", "Bluetooth"],
-    description: "Personal sound amplification with environmental adaptation",
-  },
+  }
 ];
 
 export default function ProjectsPage() {

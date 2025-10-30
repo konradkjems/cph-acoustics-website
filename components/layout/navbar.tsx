@@ -100,7 +100,9 @@ export function Navbar() {
                   href={item.href}
                   className={cn(
                     "text-base font-medium transition-colors hover:text-accent py-2",
-                    pathname === item.href ? "text-accent" : "text-primary"
+                    pathname === item.href
+                      ? "text-accent"
+                      : isScrolled ? "text-primary" : "text-white"
                   )}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
